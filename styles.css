@@ -1,0 +1,174 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+
+body {
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+/* Page container */
+.page {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: #fff;
+    padding: 20px 0;
+    box-sizing: border-box;
+}
+
+/* Different gradients for each page */
+.page1 { background: linear-gradient(135deg, #43cea2, #185a9d); }
+.page2 { background: linear-gradient(135deg, #ff758c, #ff7eb3); }
+.page3 { background: linear-gradient(135deg, #f7971e, #ffd200); }
+.page4 { background: linear-gradient(135deg, #6a11cb, #2575fc); }
+
+.container {
+    background: rgba(0,0,0,0.6);
+    padding: 50px;
+    border-radius: 30px;
+    width: 80%;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
+
+/* Titles */
+h1 {
+    font-size: 56px;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+h2 {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+/* Price */
+.price {
+    font-size: 46px;
+    font-weight: bold;
+    margin-bottom: 30px;
+    color: #FFD700;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+}
+
+/* Features list */
+ul {
+    list-style-type: none;
+    font-size: 30px;
+    line-height: 2;
+    padding: 0;
+    margin-bottom: 30px;
+    text-align: left;
+    display: inline-block;
+}
+
+ul li i {
+    margin-right: 15px;
+    color: #f1c40f;
+    font-size: 28px;
+    width: 30px; /* Align icons nicely */
+}
+
+/* Highlight text */
+.highlight {
+    font-size: 30px;
+    font-weight: bold;
+    color: #FF6347;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+}
+
+/* Add-Ons table */
+.reviews-table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    font-size: 28px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.reviews-table th, .reviews-table td {
+    border: 2px solid #fff;
+    padding: 14px 20px;
+    color: #fff;
+}
+
+.reviews-table th {
+    background-color: rgba(0,0,0,0.4);
+    font-size: 32px;
+}
+
+.reviews-table td {
+    font-size: 28px;
+    text-align: center;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        width: 90%;
+        padding: 30px;
+    }
+
+    h1 {
+        font-size: 40px;
+    }
+
+    h2 {
+        font-size: 30px;
+    }
+
+    .price {
+        font-size: 36px;
+    }
+
+    ul {
+        font-size: 24px;
+    }
+
+    .reviews-table {
+        font-size: 22px;
+    }
+
+    .reviews-table th, .reviews-table td {
+        padding: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    .price {
+        font-size: 28px;
+    }
+
+    ul {
+        font-size: 20px;
+    }
+
+    ul li i {
+        font-size: 22px;
+    }
+
+    .reviews-table {
+        width: 95%;
+        font-size: 18px;
+    }
+}
