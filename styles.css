@@ -23,6 +23,7 @@ body {
 }
 
 /* Different gradients for each page */
+.page-minimal { background: linear-gradient(135deg, #00d2ff, #3a7bd5); }
 .page1 { background: linear-gradient(135deg, #43cea2, #185a9d); }
 .page2 { background: linear-gradient(135deg, #ff758c, #ff7eb3); }
 .page3 { background: linear-gradient(135deg, #f7971e, #ffd200); }
@@ -129,6 +130,10 @@ ul li i {
 
 .reviews-table td {
     text-align: center;
+}
+
+strong {
+  margin-right: 10px; /* Adjust the value as needed */
 }
 
 /* Responsive Design */
